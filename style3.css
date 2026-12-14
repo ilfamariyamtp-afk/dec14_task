@@ -1,0 +1,55 @@
+body {
+    font-family:Arial, sans-serif;
+    margin:0;
+    padding:20px;
+    background-color:#f2f2f2;
+}
+header {
+    background-color:goldenrod;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.nav-links {
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap: 20px;
+}
+.nav-links a {
+    color:white;
+    text-decoration:none;
+    padding:10px;
+}
+.nav-links a:hover {
+    color:red;
+}
+h2 {
+    text-align: center;
+    color:goldenrod;
+    margin:25px;
+}
+.workshop-grid {
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+}
+.workshop-card {
+    background-color:white;
+    padding:20px;
+    border:1px solid #cccccc;
+    border-radius:10px;
+    text-align:center;
+}
+.workshop-card h3 {
+    color:gold;
+}
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction:column;
+        gap:10px;
+    }
+    .workshop-grid {
+        grid-template-columns:1fr;
+    }
+}

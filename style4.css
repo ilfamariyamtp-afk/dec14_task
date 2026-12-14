@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+.form-container {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: crimson;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #333333;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+textarea {
+    resize: vertical;
+}
+.buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+button[type="submit"] {
+    background-color: #27ae60;
+}
+button[type="submit"]:hover {
+    background-color: #219150;
+}
+button[type="reset"] {
+    background-color: #e74c3c;
+}
+button[type="reset"]:hover {
+    background-color: #c0392b;
+}
+@media (max-width: 450px) {
+    .form-container {
+        width: auto;
+        margin: 10px;
+    }
+}

@@ -1,0 +1,40 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+    color: #1f2937;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+#featured-deals .deal-title {
+    color: #b91c1c;
+}
+.deal-title {
+    color: #047857;
+}
+.deal-card {
+    width: 50%;
+    padding: 24px;
+    border: 3px solid #cbd5e1;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+.top-nav {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+.search-box:focus {
+    outline: 2px solid #047851;
+    border-color: #047857;
+}
+@media (max-width: 640px) {
+    .deal-card {
+        width: 100%;
+    }
+    .top-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
